@@ -1,45 +1,45 @@
 {
- "generated": "2026-12-07T19:55:51+00:00",
+ "generated": "2026-12-15T02:11:30+00:00",
  "sources": {
   "google_ads": {
    "ok": true,
    "count": 4,
-   "checked": "2026-12-07"
+   "checked": "2026-12-15"
   },
   "shopify": {
    "ok": true,
    "count": 8,
-   "checked": "2026-12-07"
+   "checked": "2026-12-15"
   },
   "linkedin": {
    "ok": true,
    "count": 46,
-   "checked": "2026-12-07"
+   "checked": "2026-12-15"
   },
   "github": {
    "ok": true,
    "count": 2,
-   "checked": "2026-12-07"
+   "checked": "2026-12-15"
   },
   "ad_manager": {
    "ok": true,
    "count": 4,
-   "checked": "2026-12-07"
+   "checked": "2026-12-15"
   },
   "klaviyo": {
    "ok": true,
    "count": 8,
-   "checked": "2026-12-07"
+   "checked": "2026-12-15"
   },
   "dv360": {
    "ok": true,
-   "count": 4,
-   "checked": "2026-12-07"
+   "count": 5,
+   "checked": "2026-12-15"
   },
   "cm360": {
    "ok": true,
    "count": 1,
-   "checked": "2026-12-07"
+   "checked": "2026-12-15"
   }
  }
 }

@@ -9,7 +9,7 @@
   "source": "https://learn.microsoft.com/en-us/linkedin/marketing/integrations/migrations",
   "note": "Header Linkedin-Version: 202206",
   "source_id": "linkedin",
-  "checked": "2026-12-07",
+  "checked": "2026-12-15",
   "sunset_seen": "2026-11-29"
  },
  {
@@ -22,7 +22,7 @@
   "source": "https://learn.microsoft.com/en-us/linkedin/marketing/integrations/migrations",
   "note": "Header Linkedin-Version: 202207",
   "source_id": "linkedin",
-  "checked": "2026-12-07",
+  "checked": "2026-12-15",
   "sunset_seen": "2026-11-29"
  },
  {
@@ -35,7 +35,7 @@
   "source": "https://learn.microsoft.com/en-us/linkedin/marketing/integrations/migrations",
   "note": "Header Linkedin-Version: 202208",
   "source_id": "linkedin",
-  "checked": "2026-12-07",
+  "checked": "2026-12-15",
   "sunset_seen": "2026-11-29"
  },
  {
@@ -48,7 +48,7 @@
   "source": "https://developers.google.com/display-video/api/deprecations",
   "note": "Deprecated 2023-03-13",
   "source_id": "dv360",
-  "checked": "2026-12-07",
+  "checked": "2026-12-15",
   "sunset_seen": "2026-11-29"
  },
  {
@@ -61,7 +61,7 @@
   "source": "https://learn.microsoft.com/en-us/linkedin/marketing/integrations/migrations",
   "note": "Header Linkedin-Version: 202209",
   "source_id": "linkedin",
-  "checked": "2026-12-07",
+  "checked": "2026-12-15",
   "sunset_seen": "2026-11-29"
  },
  {
@@ -74,7 +74,7 @@
   "source": "https://learn.microsoft.com/en-us/linkedin/marketing/integrations/migrations",
   "note": "Header Linkedin-Version: 202303",
   "source_id": "linkedin",
-  "checked": "2026-12-07",
+  "checked": "2026-12-15",
   "sunset_seen": "2026-11-29"
  },
  {
@@ -87,7 +87,7 @@
   "source": "https://learn.microsoft.com/en-us/linkedin/marketing/integrations/migrations",
   "note": "Header Linkedin-Version: 202304",
   "source_id": "linkedin",
-  "checked": "2026-12-07",
+  "checked": "2026-12-15",
   "sunset_seen": "2026-11-29"
  },
  {
@@ -100,7 +100,7 @@
   "source": "https://learn.microsoft.com/en-us/linkedin/marketing/integrations/migrations",
   "note": "Header Linkedin-Version: 202305",
   "source_id": "linkedin",
-  "checked": "2026-12-07",
+  "checked": "2026-12-15",
   "sunset_seen": "2026-11-29"
  },
  {
@@ -113,7 +113,7 @@
   "source": "https://learn.microsoft.com/en-us/linkedin/marketing/integrations/migrations",
   "note": "Header Linkedin-Version: 202308",
   "source_id": "linkedin",
-  "checked": "2026-12-07",
+  "checked": "2026-12-15",
   "sunset_seen": "2026-11-29"
  },
  {
@@ -126,7 +126,7 @@
   "source": "https://developers.google.com/display-video/api/deprecations",
   "note": "Deprecated 2024-02-15",
   "source_id": "dv360",
-  "checked": "2026-12-07",
+  "checked": "2026-12-15",
   "sunset_seen": "2026-11-29"
  },
  {
@@ -139,7 +139,7 @@
   "source": "https://learn.microsoft.com/en-us/linkedin/marketing/integrations/migrations",
   "note": "Header Linkedin-Version: 202309",
   "source_id": "linkedin",
-  "checked": "2026-12-07",
+  "checked": "2026-12-15",
   "sunset_seen": "2026-11-29"
  },
  {
@@ -152,7 +152,7 @@
   "source": "https://learn.microsoft.com/en-us/linkedin/marketing/integrations/migrations",
   "note": "Header Linkedin-Version: 202310",
   "source_id": "linkedin",
-  "checked": "2026-12-07",
+  "checked": "2026-12-15",
   "sunset_seen": "2026-11-29"
  },
  {
@@ -165,7 +165,7 @@
   "source": "https://learn.microsoft.com/en-us/linkedin/marketing/integrations/migrations",
   "note": "Header Linkedin-Version: 202311",
   "source_id": "linkedin",
-  "checked": "2026-12-07",
+  "checked": "2026-12-15",
   "sunset_seen": "2026-11-29"
  },
  {
@@ -178,7 +178,7 @@
   "source": "https://learn.microsoft.com/en-us/linkedin/marketing/integrations/migrations",
   "note": "Header Linkedin-Version: 202306",
   "source_id": "linkedin",
-  "checked": "2026-12-07",
+  "checked": "2026-12-15",
   "sunset_seen": "2026-11-29"
  },
  {
@@ -191,7 +191,7 @@
   "source": "https://learn.microsoft.com/en-us/linkedin/marketing/integrations/migrations",
   "note": "Header Linkedin-Version: 202307",
   "source_id": "linkedin",
-  "checked": "2026-12-07",
+  "checked": "2026-12-15",
   "sunset_seen": "2026-11-29"
  },
  {
@@ -204,7 +204,7 @@
   "source": "https://learn.microsoft.com/en-us/linkedin/marketing/integrations/migrations",
   "note": "Header Linkedin-Version: 202401",
   "source_id": "linkedin",
-  "checked": "2026-12-07",
+  "checked": "2026-12-15",
   "sunset_seen": "2026-11-29"
  },
  {
@@ -217,7 +217,7 @@
   "source": "https://learn.microsoft.com/en-us/linkedin/marketing/integrations/migrations",
   "note": "Header Linkedin-Version: 202402",
   "source_id": "linkedin",
-  "checked": "2026-12-07",
+  "checked": "2026-12-15",
   "sunset_seen": "2026-11-29"
  },
  {
@@ -230,7 +230,7 @@
   "source": "https://learn.microsoft.com/en-us/linkedin/marketing/integrations/migrations",
   "note": "Header Linkedin-Version: 202403",
   "source_id": "linkedin",
-  "checked": "2026-12-07",
+  "checked": "2026-12-15",
   "sunset_seen": "2026-11-29"
  },
  {
@@ -243,7 +243,7 @@
   "source": "https://learn.microsoft.com/en-us/linkedin/marketing/integrations/migrations",
   "note": "Header Linkedin-Version: 202404",
   "source_id": "linkedin",
-  "checked": "2026-12-07",
+  "checked": "2026-12-15",
   "sunset_seen": "2026-11-29"
  },
  {
@@ -256,7 +256,7 @@
   "source": "https://learn.microsoft.com/en-us/linkedin/marketing/integrations/migrations",
   "note": "Header Linkedin-Version: 202405",
   "source_id": "linkedin",
-  "checked": "2026-12-07",
+  "checked": "2026-12-15",
   "sunset_seen": "2026-11-29"
  },
  {
@@ -269,7 +269,7 @@
   "source": "https://learn.microsoft.com/en-us/linkedin/marketing/integrations/migrations",
   "note": "Header Linkedin-Version: 202406",
   "source_id": "linkedin",
-  "checked": "2026-12-07",
+  "checked": "2026-12-15",
   "sunset_seen": "2026-11-29"
  },
  {
@@ -282,7 +282,7 @@
   "source": "https://learn.microsoft.com/en-us/linkedin/marketing/integrations/migrations",
   "note": "Header Linkedin-Version: 202407",
   "source_id": "linkedin",
-  "checked": "2026-12-07",
+  "checked": "2026-12-15",
   "sunset_seen": "2026-11-29"
  },
  {
@@ -295,7 +295,7 @@
   "source": "https://learn.microsoft.com/en-us/linkedin/marketing/integrations/migrations",
   "note": "Header Linkedin-Version: 202408",
   "source_id": "linkedin",
-  "checked": "2026-12-07",
+  "checked": "2026-12-15",
   "sunset_seen": "2026-11-29"
  },
  {
@@ -308,7 +308,7 @@
   "source": "https://learn.microsoft.com/en-us/linkedin/marketing/integrations/migrations",
   "note": "Header Linkedin-Version: 202409",
   "source_id": "linkedin",
-  "checked": "2026-12-07",
+  "checked": "2026-12-15",
   "sunset_seen": "2026-11-29"
  },
  {
@@ -321,7 +321,7 @@
   "source": "https://developers.google.com/display-video/api/deprecations",
   "note": "Deprecated 2025-04-02",
   "source_id": "dv360",
-  "checked": "2026-12-07",
+  "checked": "2026-12-15",
   "sunset_seen": "2026-11-29"
  },
  {
@@ -334,7 +334,7 @@
   "source": "https://learn.microsoft.com/en-us/linkedin/marketing/integrations/migrations",
   "note": "Header Linkedin-Version: 202410",
   "source_id": "linkedin",
-  "checked": "2026-12-07",
+  "checked": "2026-12-15",
   "sunset_seen": "2026-11-29"
  },
  {
@@ -347,7 +347,7 @@
   "source": "https://learn.microsoft.com/en-us/linkedin/marketing/integrations/migrations",
   "note": "Header Linkedin-Version: 202411",
   "source_id": "linkedin",
-  "checked": "2026-12-07",
+  "checked": "2026-12-15",
   "sunset_seen": "2026-11-29"
  },
  {
@@ -360,7 +360,7 @@
   "source": "https://learn.microsoft.com/en-us/linkedin/marketing/integrations/migrations",
   "note": "Header Linkedin-Version: 202501",
   "source_id": "linkedin",
-  "checked": "2026-12-07",
+  "checked": "2026-12-15",
   "sunset_seen": "2026-11-29"
  },
  {
@@ -373,7 +373,7 @@
   "source": "https://learn.microsoft.com/en-us/linkedin/marketing/integrations/migrations",
   "note": "Header Linkedin-Version: 202502",
   "source_id": "linkedin",
-  "checked": "2026-12-07",
+  "checked": "2026-12-15",
   "sunset_seen": "2026-11-29"
  },
  {
@@ -386,7 +386,7 @@
   "source": "https://learn.microsoft.com/en-us/linkedin/marketing/integrations/migrations",
   "note": "Header Linkedin-Version: 202503",
   "source_id": "linkedin",
-  "checked": "2026-12-07",
+  "checked": "2026-12-15",
   "sunset_seen": "2026-11-29"
  },
  {
@@ -399,7 +399,7 @@
   "source": "https://learn.microsoft.com/en-us/linkedin/marketing/integrations/migrations",
   "note": "Header Linkedin-Version: 202504",
   "source_id": "linkedin",
-  "checked": "2026-12-07",
+  "checked": "2026-12-15",
   "sunset_seen": "2026-11-29"
  },
  {
@@ -412,7 +412,7 @@
   "source": "https://shopify.dev/docs/api/usage/versioning",
   "note": "After this date Shopify silently falls forward to the oldest supported version",
   "source_id": "shopify",
-  "checked": "2026-12-07",
+  "checked": "2026-12-15",
   "sunset_seen": "2026-11-29"
  },
  {
@@ -425,7 +425,7 @@
   "source": "https://learn.microsoft.com/en-us/linkedin/marketing/integrations/migrations",
   "note": "Header Linkedin-Version: 202505",
   "source_id": "linkedin",
-  "checked": "2026-12-07",
+  "checked": "2026-12-15",
   "sunset_seen": "2026-11-29"
  },
  {
@@ -438,7 +438,7 @@
   "source": "https://learn.microsoft.com/en-us/linkedin/marketing/integrations/migrations",
   "note": "Header Linkedin-Version: 202506",
   "source_id": "linkedin",
-  "checked": "2026-12-07",
+  "checked": "2026-12-15",
   "sunset_seen": "2026-11-29"
  },
  {
@@ -451,7 +451,7 @@
   "source": "https://learn.microsoft.com/en-us/linkedin/marketing/integrations/migrations",
   "note": "Header Linkedin-Version: 202507",
   "source_id": "linkedin",
-  "checked": "2026-12-07",
+  "checked": "2026-12-15",
   "sunset_seen": "2026-11-29"
  },
  {
@@ -464,7 +464,7 @@
   "source": "https://shopify.dev/docs/api/usage/versioning",
   "note": "After this date Shopify silently falls forward to the oldest supported version",
   "source_id": "shopify",
-  "checked": "2026-12-07",
+  "checked": "2026-12-15",
   "sunset_seen": "2026-11-29"
  },
  {
@@ -477,7 +477,7 @@
   "source": "https://learn.microsoft.com/en-us/linkedin/marketing/integrations/migrations",
   "note": "Header Linkedin-Version: 202508",
   "source_id": "linkedin",
-  "checked": "2026-12-07",
+  "checked": "2026-12-15",
   "sunset_seen": "2026-11-29"
  },
  {
@@ -490,7 +490,7 @@
   "source": "https://learn.microsoft.com/en-us/linkedin/marketing/integrations/migrations",
   "note": "Header Linkedin-Version: 202509",
   "source_id": "linkedin",
-  "checked": "2026-12-07",
+  "checked": "2026-12-15",
   "sunset_seen": "2026-11-29"
  },
  {
@@ -503,7 +503,7 @@
   "source": "https://learn.microsoft.com/en-us/linkedin/marketing/integrations/migrations",
   "note": "Header Linkedin-Version: 202510",
   "source_id": "linkedin",
-  "checked": "2026-12-07",
+  "checked": "2026-12-15",
   "sunset_seen": "2026-11-29"
  },
  {
@@ -516,7 +516,7 @@
   "source": "https://shopify.dev/docs/api/usage/versioning",
   "note": "After this date Shopify silently falls forward to the oldest supported version",
   "source_id": "shopify",
-  "checked": "2026-12-07",
+  "checked": "2026-12-15",
   "sunset_seen": "2026-11-29"
  },
  {
@@ -529,7 +529,7 @@
   "source": "https://learn.microsoft.com/en-us/linkedin/marketing/integrations/migrations",
   "note": "Header Linkedin-Version: 202511",
   "source_id": "linkedin",
-  "checked": "2026-12-07",
+  "checked": "2026-12-15",
   "sunset_seen": "2026-11-29"
  },
  {
@@ -556,7 +556,7 @@
   "source": "https://developers.klaviyo.com/en/docs/api_versioning_and_deprecation_policy",
   "note": "Computed from Klaviyo's policy (retired 2 years after release). Header revision: 2025-01-15",
   "source_id": "klaviyo",
-  "checked": "2026-12-07",
+  "checked": "2026-12-15",
   "sunset_seen": "2026-11-29"
  },
  {
@@ -569,7 +569,7 @@
   "source": "https://learn.microsoft.com/en-us/linkedin/marketing/integrations/migrations",
   "note": "Header Linkedin-Version: 202601",
   "source_id": "linkedin",
-  "checked": "2026-12-07",
+  "checked": "2026-12-15",
   "sunset_seen": "2026-11-29"
  },
  {
@@ -582,7 +582,7 @@
   "source": "https://shopify.dev/docs/api/usage/versioning",
   "note": "After this date Shopify silently falls forward to the oldest supported version",
   "source_id": "shopify",
-  "checked": "2026-12-07",
+  "checked": "2026-12-15",
   "sunset_seen": "2026-11-29"
  },
  {
@@ -595,7 +595,7 @@
   "source": "https://developers.google.com/google-ads/api/docs/sunset-dates",
   "note": "Tentative: any day of that month",
   "source_id": "google_ads",
-  "checked": "2026-12-07",
+  "checked": "2026-12-15",
   "sunset_seen": "2026-11-29"
  },
  {
@@ -608,7 +608,7 @@
   "source": "https://learn.microsoft.com/en-us/linkedin/marketing/integrations/migrations",
   "note": "Header Linkedin-Version: 202602",
   "source_id": "linkedin",
-  "checked": "2026-12-07",
+  "checked": "2026-12-15",
   "sunset_seen": "2026-11-29"
  },
  {
@@ -616,13 +616,14 @@
   "api": "Google Ad Manager API",
   "version": "v202602",
   "released": "2026-02-19",
-  "sunset": "2027-02-26",
+  "sunset": "2027-03-01",
   "precision": "day",
   "source": "https://developers.google.com/ad-manager/api/deprecation",
   "note": "Deprecated from 2026-11-30. Dates from Google's api-schedule.csv",
   "source_id": "ad_manager",
-  "checked": "2026-12-07",
-  "sunset_seen": "2026-11-29"
+  "checked": "2026-12-15",
+  "sunset_seen": "2026-12-15",
+  "previous_sunset": "2027-02-26"
  },
  {
   "platform": "LinkedIn",
@@ -634,7 +635,7 @@
   "source": "https://learn.microsoft.com/en-us/linkedin/marketing/integrations/migrations",
   "note": "Header Linkedin-Version: 202603",
   "source_id": "linkedin",
-  "checked": "2026-12-07",
+  "checked": "2026-12-15",
   "sunset_seen": "2026-11-29"
  },
  {
@@ -647,7 +648,7 @@
   "source": "https://developers.klaviyo.com/en/docs/api_versioning_and_deprecation_policy",
   "note": "Computed from Klaviyo's policy (retired 2 years after release). Header revision: 2025-04-15",
   "source_id": "klaviyo",
-  "checked": "2026-12-07",
+  "checked": "2026-12-15",
   "sunset_seen": "2026-11-29"
  },
  {
@@ -660,7 +661,7 @@
   "source": "https://learn.microsoft.com/en-us/linkedin/marketing/integrations/migrations",
   "note": "Header Linkedin-Version: 202604",
   "source_id": "linkedin",
-  "checked": "2026-12-07",
+  "checked": "2026-12-15",
   "sunset_seen": "2026-11-29"
  },
  {
@@ -673,7 +674,7 @@
   "source": "https://shopify.dev/docs/api/usage/versioning",
   "note": "After this date Shopify silently falls forward to the oldest supported version",
   "source_id": "shopify",
-  "checked": "2026-12-07",
+  "checked": "2026-12-15",
   "sunset_seen": "2026-11-29"
  },
  {
@@ -686,7 +687,7 @@
   "source": "https://developers.google.com/google-ads/api/docs/sunset-dates",
   "note": "Tentative: any day of that month",
   "source_id": "google_ads",
-  "checked": "2026-12-07",
+  "checked": "2026-12-15",
   "sunset_seen": "2026-11-29"
  },
  {
@@ -699,7 +700,7 @@
   "source": "https://learn.microsoft.com/en-us/linkedin/marketing/integrations/migrations",
   "note": "Header Linkedin-Version: 202605",
   "source_id": "linkedin",
-  "checked": "2026-12-07",
+  "checked": "2026-12-15",
   "sunset_seen": "2026-11-29"
  },
  {
@@ -707,13 +708,14 @@
   "api": "Google Ad Manager API",
   "version": "v202605",
   "released": "2026-05-20",
-  "sunset": "2027-05-28",
+  "sunset": "2027-06-01",
   "precision": "day",
   "source": "https://developers.google.com/ad-manager/api/deprecation",
-  "note": "Deprecated from 2027-02-26. Dates from Google's api-schedule.csv",
+  "note": "Deprecated from 2026-12-08. Dates from Google's api-schedule.csv",
   "source_id": "ad_manager",
-  "checked": "2026-12-07",
-  "sunset_seen": "2026-11-29"
+  "checked": "2026-12-15",
+  "sunset_seen": "2026-12-15",
+  "previous_sunset": "2027-05-28"
  },
  {
   "platform": "LinkedIn",
@@ -725,7 +727,7 @@
   "source": "https://learn.microsoft.com/en-us/linkedin/marketing/integrations/migrations",
   "note": "Header Linkedin-Version: 202606",
   "source_id": "linkedin",
-  "checked": "2026-12-07",
+  "checked": "2026-12-15",
   "sunset_seen": "2026-11-29"
  },
  {
@@ -738,7 +740,7 @@
   "source": "https://developers.klaviyo.com/en/docs/api_versioning_and_deprecation_policy",
   "note": "Computed from Klaviyo's policy (retired 2 years after release). Header revision: 2025-07-15",
   "source_id": "klaviyo",
-  "checked": "2026-12-07",
+  "checked": "2026-12-15",
   "sunset_seen": "2026-11-29"
  },
  {
@@ -751,7 +753,7 @@
   "source": "https://learn.microsoft.com/en-us/linkedin/marketing/integrations/migrations",
   "note": "Header Linkedin-Version: 202607",
   "source_id": "linkedin",
-  "checked": "2026-12-07",
+  "checked": "2026-12-15",
   "sunset_seen": "2026-11-29"
  },
  {
@@ -764,7 +766,7 @@
   "source": "https://shopify.dev/docs/api/usage/versioning",
   "note": "After this date Shopify silently falls forward to the oldest supported version",
   "source_id": "shopify",
-  "checked": "2026-12-07",
+  "checked": "2026-12-15",
   "sunset_seen": "2026-11-29"
  },
  {
@@ -777,7 +779,7 @@
   "source": "https://developers.google.com/google-ads/api/docs/sunset-dates",
   "note": "Tentative: any day of that month",
   "source_id": "google_ads",
-  "checked": "2026-12-07",
+  "checked": "2026-12-15",
   "sunset_seen": "2026-11-29"
  },
  {
@@ -790,20 +792,7 @@
   "source": "https://learn.microsoft.com/en-us/linkedin/marketing/integrations/migrations",
   "note": "Header Linkedin-Version: 202608",
   "source_id": "linkedin",
-  "checked": "2026-12-07",
-  "sunset_seen": "2026-11-29"
- },
- {
-  "platform": "Google",
-  "api": "Google Ad Manager API",
-  "version": "v202608",
-  "released": "2026-08-19",
-  "sunset": "2027-08-31",
-  "precision": "day",
-  "source": "https://developers.google.com/ad-manager/api/deprecation",
-  "note": "Deprecated from 2027-05-28. Dates from Google's api-schedule.csv",
-  "source_id": "ad_manager",
-  "checked": "2026-12-07",
+  "checked": "2026-12-15",
   "sunset_seen": "2026-11-29"
  },
  {
@@ -816,7 +805,7 @@
   "source": "https://learn.microsoft.com/en-us/linkedin/marketing/integrations/migrations",
   "note": "Header Linkedin-Version: 202609",
   "source_id": "linkedin",
-  "checked": "2026-12-07",
+  "checked": "2026-12-15",
   "sunset_seen": "2026-11-29"
  },
  {
@@ -829,7 +818,7 @@
   "source": "https://developers.klaviyo.com/en/docs/api_versioning_and_deprecation_policy",
   "note": "Computed from Klaviyo's policy (retired 2 years after release). Header revision: 2025-10-15",
   "source_id": "klaviyo",
-  "checked": "2026-12-07",
+  "checked": "2026-12-15",
   "sunset_seen": "2026-11-29"
  },
  {
@@ -842,7 +831,7 @@
   "source": "https://learn.microsoft.com/en-us/linkedin/marketing/integrations/migrations",
   "note": "Header Linkedin-Version: 202610",
   "source_id": "linkedin",
-  "checked": "2026-12-07",
+  "checked": "2026-12-15",
   "sunset_seen": "2026-11-29"
  },
  {
@@ -855,7 +844,7 @@
   "source": "https://shopify.dev/docs/api/usage/versioning",
   "note": "After this date Shopify silently falls forward to the oldest supported version",
   "source_id": "shopify",
-  "checked": "2026-12-07",
+  "checked": "2026-12-15",
   "sunset_seen": "2026-11-29"
  },
  {
@@ -868,7 +857,7 @@
   "source": "https://developers.google.com/google-ads/api/docs/sunset-dates",
   "note": "Tentative: any day of that month",
   "source_id": "google_ads",
-  "checked": "2026-12-07",
+  "checked": "2026-12-15",
   "sunset_seen": "2026-11-29"
  },
  {
@@ -881,7 +870,7 @@
   "source": "https://learn.microsoft.com/en-us/linkedin/marketing/integrations/migrations",
   "note": "Header Linkedin-Version: 202611",
   "source_id": "linkedin",
-  "checked": "2026-12-07",
+  "checked": "2026-12-15",
   "sunset_seen": "2026-11-29"
  },
  {
@@ -894,7 +883,7 @@
   "source": "https://developers.klaviyo.com/en/docs/api_versioning_and_deprecation_policy",
   "note": "Computed from Klaviyo's policy (retired 2 years after release). Header revision: 2026-01-15",
   "source_id": "klaviyo",
-  "checked": "2026-12-07",
+  "checked": "2026-12-15",
   "sunset_seen": "2026-11-29"
  },
  {
@@ -907,8 +896,22 @@
   "source": "https://shopify.dev/docs/api/usage/versioning",
   "note": "After this date Shopify silently falls forward to the oldest supported version",
   "source_id": "shopify",
-  "checked": "2026-12-07",
+  "checked": "2026-12-15",
   "sunset_seen": "2026-11-29"
+ },
+ {
+  "platform": "Google",
+  "api": "Google Ad Manager API",
+  "version": "v202608",
+  "released": "2026-08-19",
+  "sunset": "2028-03-01",
+  "precision": "day",
+  "source": "https://developers.google.com/ad-manager/api/deprecation",
+  "note": "Deprecated from 2026-12-08. Dates from Google's api-schedule.csv",
+  "source_id": "ad_manager",
+  "checked": "2026-12-15",
+  "sunset_seen": "2026-12-15",
+  "previous_sunset": "2027-08-31"
  },
  {
   "platform": "GitHub",
@@ -920,7 +923,7 @@
   "source": "https://docs.github.com/en/rest/about-the-rest-api/api-versions",
   "note": "Header X-GitHub-Api-Version: 2022-11-28",
   "source_id": "github",
-  "checked": "2026-12-07",
+  "checked": "2026-12-15",
   "sunset_seen": "2026-11-29"
  },
  {
@@ -933,7 +936,7 @@
   "source": "https://developers.klaviyo.com/en/docs/api_versioning_and_deprecation_policy",
   "note": "Computed from Klaviyo's policy (retired 2 years after release). Header revision: 2026-04-15",
   "source_id": "klaviyo",
-  "checked": "2026-12-07",
+  "checked": "2026-12-15",
   "sunset_seen": "2026-11-29"
  },
  {
@@ -946,7 +949,7 @@
   "source": "https://developers.klaviyo.com/en/docs/api_versioning_and_deprecation_policy",
   "note": "Computed from Klaviyo's policy (retired 2 years after release). Header revision: 2026-07-15",
   "source_id": "klaviyo",
-  "checked": "2026-12-07",
+  "checked": "2026-12-15",
   "sunset_seen": "2026-11-29"
  },
  {
@@ -959,7 +962,7 @@
   "source": "https://developers.klaviyo.com/en/docs/api_versioning_and_deprecation_policy",
   "note": "Computed from Klaviyo's policy (retired 2 years after release). Header revision: 2026-10-15",
   "source_id": "klaviyo",
-  "checked": "2026-12-07",
+  "checked": "2026-12-15",
   "sunset_seen": "2026-11-29"
  },
  {
@@ -972,7 +975,7 @@
   "source": "https://docs.github.com/en/rest/about-the-rest-api/api-versions",
   "note": "Header X-GitHub-Api-Version: 2026-03-10",
   "source_id": "github",
-  "checked": "2026-12-07",
+  "checked": "2026-12-15",
   "sunset_seen": "2026-11-29"
  },
  {
@@ -985,8 +988,21 @@
   "source": "https://developers.google.com/display-video/api/deprecations",
   "note": "",
   "source_id": "dv360",
-  "checked": "2026-12-07",
+  "checked": "2026-12-15",
   "sunset_seen": "2026-11-29"
+ },
+ {
+  "platform": "Google",
+  "api": "Display & Video 360 API",
+  "version": "v5",
+  "released": "2026-12-11",
+  "sunset": null,
+  "precision": "unscheduled",
+  "source": "https://developers.google.com/display-video/api/deprecations",
+  "note": "",
+  "source_id": "dv360",
+  "checked": "2026-12-15",
+  "sunset_seen": "2026-12-15"
  },
  {
   "platform": "Google",
@@ -998,7 +1014,7 @@
   "source": "https://developers.google.com/doubleclick-advertisers/deprecation",
   "note": "",
   "source_id": "cm360",
-  "checked": "2026-12-07",
+  "checked": "2026-12-15",
   "sunset_seen": "2026-11-29"
  }
 ]

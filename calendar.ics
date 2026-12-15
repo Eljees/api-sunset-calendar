@@ -658,10 +658,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:google-google-ad-manager-api-v202602@api-sunset-calendar
 DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20270226
-DTEND;VALUE=DATE:20270227
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
 SUMMARY:Google Ad Manager API v202602 sunset
-DESCRIPTION:Google Ad Manager API v202602 stops working on 2027-02-26. Depr
+DESCRIPTION:Google Ad Manager API v202602 stops working on 2027-03-01. Depr
  ecated from 2026-11-30. Dates from Google's api-schedule.csv Source: https
  ://developers.google.com/ad-manager/api/deprecation
 URL:https://developers.google.com/ad-manager/api/deprecation
@@ -755,11 +755,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:google-google-ad-manager-api-v202605@api-sunset-calendar
 DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20270528
-DTEND;VALUE=DATE:20270529
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
 SUMMARY:Google Ad Manager API v202605 sunset
-DESCRIPTION:Google Ad Manager API v202605 stops working on 2027-05-28. Depr
- ecated from 2027-02-26. Dates from Google's api-schedule.csv Source: https
+DESCRIPTION:Google Ad Manager API v202605 stops working on 2027-06-01. Depr
+ ecated from 2026-12-08. Dates from Google's api-schedule.csv Source: https
  ://developers.google.com/ad-manager/api/deprecation
 URL:https://developers.google.com/ad-manager/api/deprecation
 STATUS:CONFIRMED
@@ -846,19 +846,6 @@ DESCRIPTION:LinkedIn Marketing API 202608 stops working on 2027-08-17. Head
  edin/marketing/integrations/migrations
 URL:https://learn.microsoft.com/en-us/linkedin/marketing/integrations/migra
  tions
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:google-google-ad-manager-api-v202608@api-sunset-calendar
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20270831
-DTEND;VALUE=DATE:20270901
-SUMMARY:Google Ad Manager API v202608 sunset
-DESCRIPTION:Google Ad Manager API v202608 stops working on 2027-08-31. Depr
- ecated from 2027-05-28. Dates from Google's api-schedule.csv Source: https
- ://developers.google.com/ad-manager/api/deprecation
-URL:https://developers.google.com/ad-manager/api/deprecation
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -972,6 +959,19 @@ DESCRIPTION:Shopify Admin & Storefront API 2027-01 stops working on 2028-01
  -16. After this date Shopify silently falls forward to the oldest supporte
  d version Source: https://shopify.dev/docs/api/usage/versioning
 URL:https://shopify.dev/docs/api/usage/versioning
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:google-google-ad-manager-api-v202608@api-sunset-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280301
+DTEND;VALUE=DATE:20280302
+SUMMARY:Google Ad Manager API v202608 sunset
+DESCRIPTION:Google Ad Manager API v202608 stops working on 2028-03-01. Depr
+ ecated from 2026-12-08. Dates from Google's api-schedule.csv Source: https
+ ://developers.google.com/ad-manager/api/deprecation
+URL:https://developers.google.com/ad-manager/api/deprecation
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
